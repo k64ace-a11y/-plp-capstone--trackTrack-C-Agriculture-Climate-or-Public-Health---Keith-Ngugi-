@@ -1,0 +1,17 @@
+table,action,rows_affected,detail
+climate,Trimmed county whitespace/title-cased,1,
+climate,Parsed month as datetime,0,
+climate,Imputed missing rainfall_mm with county median or overall median,3,
+climate,Imputed missing mean_temp_c with county median or overall median,0,
+climate,Replaced implausible temperature outside 0–60°C,1,
+climate,Removed duplicate rows,0,
+climate,Row-count reconciliation,0,6204 before; 6204 after
+crop_production,Trimmed county whitespace/title-cased,0,
+crop_production,Standardised crop labels,1,
+crop_production,Parsed month as datetime,0,
+crop_production,Imputed missing area_harvested_ha with county median or overall median,0,
+crop_production,Imputed missing yield_t_ha with county median or overall median,0,
+crop_production,Imputed missing production_tonnes with county median or overall median,1,
+crop_production,Replaced negative yield_t_ha with median,1,
+crop_production,Removed duplicate rows,0,
+crop_production,Row-count reconciliation,0,18612 before; 18612 after
